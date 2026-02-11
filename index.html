@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ملخص فيزياء - الكهرباء والمغناطيسية | كلية الهندسة</title>
+  <style>
+    :root {
+      --primary-blue: #1e40af;
+      --primary-dark: #1e3a8a;
+      --accent-blue: #3b82f6;
+      --accent-green: #10b981;
+      --light-bg: #f8fafc;
+      --dark-text: #0f172a;
+      --gray-bg: #f1f5f9;
+      --border-color: #cbd5e1;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+    body {
+      background: linear-gradient(135deg, #f0f7ff 0%, #e2e8f0 100%);
+      color: var(--dark-text);
+      line-height: 1.7;
+      padding: 20px;
+    }
+    
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 18px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+      overflow: hidden;
+    }
+    
+    header {
+      background: linear-gradient(120deg, var(--primary-blue), var(--primary-dark));
+      color: white;
+      padding: 45px 40px;
+      text-align: center;
+      position: relative;
+    }
+    
+    h1 {
+      font-size: 2.9rem;
+      margin-bottom: 12px;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    
+    .subtitle {
+      font-size: 1.7rem;
+      opacity: 0.95;
+      margin-top: 10px;
+      font-weight: 300;
+      letter-spacing: 1px;
+    }
+    
+    .university-info {
+      background: rgba(255,255,255,0.15);
+      display: inline-block;
+      padding: 8px 25px;
+      border-radius: 30px;
+      margin-top: 15px;
+      font-size: 1.3rem;
+    }
+    
+    .content-section {
+      padding: 45px;
+    }
+    
+    .section {
+      margin-bottom: 35px;
+      padding: 30px;
+      background: var(--light-bg);
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      border: 1px solid var(--border-color);
+    }
+    
+    .section:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 7px 20px rgba(0,0,0,0.12);
+    }
+    
+    .section-title {
+      color: var(--primary-blue);
+      font-size: 2.1rem;
+      margin-bottom: 25px;
+      padding-bottom: 12px;
+      border-bottom: 3px solid var(--accent-blue);
+      font-weight: 700;
+      text-align: center;
+    }
+    
+    .formula-box {
+      background: white;
+      padding: 22px;
+      border-radius: 12px;
+      text-align: center;
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 1.65rem;
+      margin: 20px 0;
+      font-weight: 600;
+      border: 2px solid var(--accent-blue);
+      box-shadow: 0 3px 10px rgba(59, 130, 246, 0.15);
+      letter-spacing: 0.5px;
+    }
+    
+    .arabic-side {
+      background: linear-gradient(135deg, #f0f9ff, #dbeafe);
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 25px;
+      border-right: 4px solid var(--primary-blue);
+    }
+    
+    .english-side {
+      background: linear-gradient(135deg, #f0fdf4, #dcfce7);
+      border-radius: 12px;
+      padding: 25px;
+      border-left: 4px solid var(--accent-green);
+      direction: ltr;
+      text-align: left;
+    }
+    
+    .english-side h3, 
+    .english-side p, 
+    .english-side .point {
+      direction: ltr;
+      text-align: left;
+    }
+    
+    .point {
+      margin: 14px 0;
+      padding-right: 30px;
+      font-size: 1.15rem;
+      position: relative;
+      line-height: 1.6;
+    }
+    
+    .point:before {
+      content: "•";
+      color: var(--accent-blue);
+      font-size: 1.8rem;
+      position: absolute;
+      right: 0;
+      top: -4px;
+      font-weight: bold;
+    }
+    
+    .english-side .point:before {
+      right: auto;
+      left: 0;
+      padding-left: 5px;
+    }
+    
+    .english-side .point {
+      padding-right: 0;
+      padding-left: 30px;
+    }
+    
+    .section-number {
+      display: inline-block;
+      width: 36px;
+      height: 36px;
+      background: var(--primary-blue);
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 36px;
+      font-weight: bold;
+      font-size: 1.3rem;
+      margin-left: 10px;
+    }
+    
+    .copyright {
+      background: var(--dark-text);
+      color: white;
+      text-align: center;
+      padding: 35px;
+      margin-top: 25px;
+      font-size: 1.25rem;
+      border-top: 4px solid var(--accent-blue);
+    }
+    
+    .engineer-name {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--accent-blue);
+      margin: 20px 0 15px;
+      letter-spacing: 1.5px;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    
+    .english-name {
+      font-size: 1.65rem;
+      margin-bottom: 15px;
+      color: var(--accent-green);
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    
+    .university {
+      font-size: 1.55rem;
+      color: #cbd5e1;
+      margin: 15px 0 10px;
+      font-weight: 500;
+    }
+    
+    .year {
+      background: rgba(59, 130, 246, 0.2);
+      display: inline-block;
+      padding: 10px 28px;
+      border-radius: 30px;
+      margin-top: 15px;
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    
+    @media (max-width: 992px) {
+      .content-section {
+        padding: 30px;
+      }
+      
+      h1 {
+        font-size: 2.4rem;
+      }
+      
+      .subtitle {
+        font-size: 1.4rem;
+      }
+      
+      .formula-box {
+        font-size: 1.45rem;
+        padding: 18px;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      header {
+        padding: 35px 25px;
+      }
+      
+      h1 {
+        font-size: 2.1rem;
+      }
+      
+      .subtitle {
+        font-size: 1.25rem;
+      }
+      
+      .section-title {
+        font-size: 1.8rem;
+      }
+      
+      .formula-box {
+        font-size: 1.35rem;
+        padding: 16px;
+      }
+      
+      .point {
+        font-size: 1.05rem;
+        padding-right: 25px;
+      }
+      
+      .english-side .point {
+        padding-left: 25px;
+      }
+      
+      .engineer-name {
+        font-size: 1.9rem;
+      }
+      
+      .english-name {
+        font-size: 1.45rem;
+      }
+      
+      .university {
+        font-size: 1.4rem;
+      }
+      
+      .year {
+        font-size: 1.25rem;
+        padding: 8px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>الكهرباء والمغناطيسية</h1>
+      <div class="subtitle">فرق الجهد الكهربائي والسعة الكهربائية</div>
+      <div class="university-info">كلية الهندسة – جامعة المنارة</div>
+    </header>
+    
+    <div class="content-section">
+      <!-- القانون 1 -->
+      <div class="section">
+        <h2 class="section-title"><span class="section-number">1</span> فرق الجهد الكهربائي | Electric Potential Difference</h2>
+        
+        <div class="arabic-side">
+          <h3>العربية</h3>
+          <div class="point"><strong>التعريف:</strong> الشغل المبذول لنقل شحنة موجبة وحدة من النقطة A إلى النقطة B ضد القوى الكهربائية</div>
+          <div class="formula-box">V<sub>B</sub> - V<sub>A</sub> = W / q</div>
+          <div class="point"><strong>الوحدة:</strong> فولت (V) = 1 جول/كولوم</div>
+          <div class="point">كمية قياسية (قد تكون موجبة أو سالبة حسب اتجاه الشغل)</div>
+        </div>
+        
+        <div class="english-side">
+          <h3>English</h3>
+          <div class="point"><strong>Definition:</strong> Work done per unit positive charge to move it from point A to B against electric forces</div>
+          <div class="formula-box">V<sub>B</sub> - V<sub>A</sub> = W / q</div>
+          <div class="point"><strong>Unit:</strong> Volt (V) = 1 Joule/Coulomb</div>
+          <div class="point">Scalar quantity (may be positive or negative depending on work direction)</div>
+        </div>
+      </div>
+      
+      <!-- القانون 2 -->
+      <div class="section">
+        <h2 class="section-title"><span class="section-number">2</span> الجهد المطلق | Absolute Electric Potential</h2>
+        
+        <div class="arabic-side">
+          <h3>العربية</h3>
+          <div class="point">الشغل اللازم لجلب شحنة موجبة وحدة من اللانهاية إلى نقطة:</div>
+          <div class="formula-box">V = k · q / r</div>
+          <div class="point">حيث: k = 8.99 × 10<sup>9</sup> N·m²/C² (ثابت كولوم)</div>
+          <div class="point">لعدة شحنات: V = k · Σ (q<sub>i</sub> / r<sub>i</sub>)</div>
+        </div>
+        
+        <div class="english-side">
+          <h3>English</h3>
+          <div class="point">Work required to bring unit positive charge from infinity to a point:</div>
+          <div class="formula-box">V = k · q / r</div>
+          <div class="point">where: k = 8.99 × 10<sup>9</sup> N·m²/C² (Coulomb constant)</div>
+          <div class="point">For multiple charges: V = k · Σ (q<sub>i</sub> / r<sub>i</sub>)</div>
+        </div>
+      </div>
+      
+      <!-- القانون 3 -->
+      <div class="section">
+        <h2 class="section-title"><span class="section-number">3</span> الطاقة الكامنة الكهربائية | Electrical Potential Energy</h2>
+        
+        <div class="arabic-side">
+          <h3>العربية</h3>
+          <div class="point">الطاقة المخزنة عند نقل شحنة q خلال فرق جهد V:</div>
+          <div class="formula-box">ΔPE<sub>e</sub> = q · V</div>
+          <div class="point">الشحنة الموجبة تفقد طاقة عند الانتقال إلى جهد أقل</div>
+        </div>
+        
+        <div class="english-side">
+          <h3>English</h3>
+          <div class="point">Energy stored when charge q moved through potential difference V:</div>
+          <div class="formula-box">ΔPE<sub>e</sub> = q · V</div>
+          <div class="point">Positive charge loses PE when moving to lower potential</div>
+        </div>
+      </div>
+      
+      <!-- القانون 4 -->
+      <div class="section">
+        <h2 class="section-title"><span class="section-number">4</span> العلاقة بين المجال الكهربائي والجهد | Relation Between E and V</h2>
+        
+        <div class="arabic-side">
+          <h3>العربية</h3>
+          <div class="point"><strong>في حالة الألواح المتوازية (مجال منظم):</strong></div>
+          <div class="formula-box">V = E · d</div>
+          <div class="point">حيث: E = شدة المجال الكهربائي</div>
+          <div class="point">d = البعد بين الألواح</div>
+        </div>
+        
+        <div class="english-side">
+          <h3>English</h3>
+          <div class="point"><strong>Uniform field case (Parallel Plates):</strong></div>
+          <div class="formula-box">V = E · d</div>
+          <div class="point">where: E = electric field strength</div>
+          <div class="point">d = plate separation</div>
+        </div>
+      </div>
+      
+      <!-- القانون 5 -->
+      <div class="section">
+        <h2 class="section-title"><span class="section-number">5</span> السعة الكهربائية | Capacitance</h2>
+        
+        <div class="arabic-side">
+          <h3>العربية</h3>
+          <div class="point"><strong>التعريف:</strong></div>
+          <div class="formula-box">C = q / V</div>
+          <div class="point"><strong>الوحدة:</strong> فاراد (F) = 1 كولوم/فولت</div>
+          <div class="point"><strong>مكثف الألواح المتوازية:</strong></div>
+          <div class="formula-box">C = K · ε₀ · A / d</div>
+          <div class="point">حيث: ε₀ = 8.85 × 10<sup>-12</sup> F/m</div>
+          <div class="point">K = ثابت العزل، A = المساحة، d = البعد بين الألواح</div>
+        </div>
+        
+        <div class="english-side">
+          <h3>English</h3>
+          <div class="point"><strong>Definition:</strong></div>
+          <div class="formula-box">C = q / V</div>
+          <div class="point"><strong>Unit:</strong> Farad (F) = 1 Coulomb/Volt</div>
+          <div class="point"><strong>Parallel-plate capacitor:</strong></div>
+          <div class="formula-box">C = K · ε₀ · A / d</div>
+          <div class="point">where: ε₀ = 8.85 × 10<sup>-12</sup> F/m</div>
+          <div class="point">K = dielectric constant, A = plate area, d = plate separation</div>
+        </div>
+      </div>
+      
+      <!-- القانون 6 -->
+      <div class="section">
+        <h2 class="section-title"><span class="section-number">6</span> توصيل المكثفات | Capacitor Combinations</h2>
+        
+        <div class="arabic-side">
+          <h3>التوصيل المتوازي | Parallel Connection</h3>
+          <div class="formula-box">C<sub>eq</sub> = C₁ + C₂ + C₃</div>
+          <div class="point">نفس فرق الجهد على جميع المكثفات</div>
+          <div class="point">الشحنات تُجمع</div>
+          
+          <h3 style="margin-top: 25px; color: var(--primary-blue); border-top: 2px dashed var(--border-color); padding-top: 20px;">التوصيل على التوالي | Series Connection</h3>
+          <div class="formula-box">1 / C<sub>eq</sub> = 1/C₁ + 1/C₂ + 1/C₃</div>
+          <div class="point">نفس الشحنة على جميع المكثفات</div>
+          <div class="point">فروق الجهد تُجمع</div>
+        </div>
+        
+        <div class="english-side">
+          <h3>Parallel Connection</h3>
+          <div class="formula-box">C<sub>eq</sub> = C₁ + C₂ + C₃</div>
+          <div class="point">Same voltage across all capacitors</div>
+          <div class="point">Charges add up</div>
+          
+          <h3 style="margin-top: 25px; color: var(--accent-green); border-top: 2px dashed #d1fae5; padding-top: 20px;">Series Connection</h3>
+          <div class="formula-box">1 / C<sub>eq</sub> = 1/C₁ + 1/C₂ + 1/C₃</div>
+          <div class="point">Same charge on all capacitors</div>
+          <div class="point">Voltages add up</div>
+        </div>
+      </div>
+      
+      <!-- القانون 7 -->
+      <div class="section">
+        <h2 class="section-title"><span class="section-number">7</span> الطاقة المخزنة في المكثف | Energy Stored in Capacitor</h2>
+        
+        <div class="arabic-side">
+          <h3>العربية</h3>
+          <div class="formula-box">PE<sub>e</sub> = ½ qV = ½ CV² = q² / 2C</div>
+        </div>
+        
+        <div class="english-side">
+          <h3>English</h3>
+          <div class="formula-box">PE<sub>e</sub> = ½ qV = ½ CV² = q² / 2C</div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="copyright">
+      <div>الحقوق محفوظة © 2026</div>
+      <div class="engineer-name">المهندس والمبرمج: علي عدنان كاظم</div>
+      <div class="english-name">Ali Adnan Kazem — Programmer & Engineer</div>
+      <div class="university">جامعة المنارة – كلية الهندسة</div>
+      <div class="year">المرحلة الأولى | 2023-2024</div>
+    </div>
+  </div>
+</body>
+</html>
